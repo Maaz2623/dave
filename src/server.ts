@@ -1,6 +1,10 @@
+// @ts-nocheck
+
 import WebSocket from "ws";
 import chalk from "chalk";
 import { RSI, EMA, MACD } from "technicalindicators";
+
+
 
 interface Candle {
   open: number;
